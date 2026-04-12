@@ -1,11 +1,11 @@
 from dotenv import load_dotenv
+load_dotenv()
+
 from langchain.chat_models import init_chat_model
 from langchain_community.document_loaders import WebBaseLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
-
-load_dotenv()
 
 # === INDEXAÇÃO (feita 1 vez) ===
 
